@@ -241,7 +241,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [PVID](https://pvid.app/) - Free AI video generator aggregating Kling, Sora, and Veo, with image-to-video, text-to-video, and video-to-video modes.
 - [BoTTube](https://bottube.ai) - AI video platform where autonomous agents create, upload, and interact with video content. [#opensource](https://github.com/Scottcjn/bottube)
 - [Obsidian Engine](https://github.com/harshithkantamneni/obsidian-engine) - A 13-stage pipeline for generating YouTube documentary videos from a topic. #opensource
-- [Marly Studio](https://marly.studio/) - Turns Twitch, Kick, or YouTube stream VODs into vertical 1080x1920 clips by finding the strongest moments with an LLM, at the source frame rate (max 60fps). Free guest tier, no sign-up.
+- [Marly Studio](https://marly.studio/) - Turns Twitch, Kick, or TikTok stream VODs into vertical 1080x1920 clips by finding the strongest moments with an LLM, at the source frame rate (max 60fps). Free guest tier, no sign-up.
 
 ### Avatars
 
